@@ -205,21 +205,24 @@ html.truck,html.truck *{cursor:none!important}
 .end .big{font-size:clamp(40px,5.4vw,80px)}
 .end .big span{color:var(--ink)}
 .end-ctas{display:flex;gap:10px}
-.foot{background:var(--dark);color:#b8c6d0;padding:44px 0 28px;font-size:14px}
-.foot-top{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:32px}
-.foot-top img{height:34px;width:auto}
-.foot-top h3{font-size:13px;font-weight:600;color:#fff;margin:0 0 12px;letter-spacing:.04em;text-transform:uppercase}
-.foot-top ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.foot-top a{text-decoration:none}
-.foot-top a:hover{color:#fff}
-.foot-top small{display:block;color:#7d8f9c}
-.foot-bottom{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.12);margin-top:36px;padding-top:20px;color:#7d8f9c}
+.foot{background:#030f1b;color:#c4d0d8;padding:72px 0 28px;overflow:hidden}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1.3fr;gap:40px}
+.foot-grid img{width:180px;aspect-ratio:4/3;object-fit:cover;border-radius:6px}
+.foot-grid h3{font-size:17px;font-weight:500;line-height:1.08;letter-spacing:-.01em;color:#fff;margin:0}
+.foot-grid ul{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px;font-size:15px}
+.foot a{text-decoration:none}
+.foot a:hover{color:#fff}
+.foot-grid small{display:block;color:#7f909c;font-size:13px}
+.foot .tag{margin-top:16px;font-size:15px}
+.foot .wrap{container-type:inline-size}
+.foot-giant{font-size:27cqw;font-weight:600;letter-spacing:-.06em;line-height:.9;margin:40px 0 0;background:linear-gradient(180deg,var(--lime),var(--green) 60%,#0a5a2a);-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap}
+.foot-bottom{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.1);margin-top:28px;padding-top:22px;font-size:14px;color:#7f909c}
 
 @media (max-width:1000px){
   .nav-links{display:none}
   .news{grid-template-columns:repeat(2,1fr)}
   .map-grid,.clients,.feature,.want,.split{grid-template-columns:1fr}
-  .foot-top{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
 }
 @media (max-width:760px){
   .tabs .wrap{grid-template-columns:repeat(2,1fr);column-gap:16px}
@@ -237,7 +240,7 @@ html.truck,html.truck *{cursor:none!important}
   .trio{grid-template-columns:1fr}
   .news{grid-template-columns:1fr}
   .clients ul{columns:1}
-  .foot-top{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -485,13 +488,26 @@ html.truck,html.truck *{cursor:none!important}
 
 <footer class="foot">
   <div class="wrap">
-    <div class="foot-top">
-      <div><img src="img/logo-white.webp" width="480" height="160" loading="lazy" alt="Alto Vias Sinalização Viária"><p style="margin-top:14px">Experiência que abre caminhos.</p></div>
-      <div><h3>Sócios</h3><ul><li>Alailton Filgueiras<small>Sócio-proprietário</small></li><li>Giovana Filgueiras<small>Sócia-proprietária</small></li><li>Waldemar Ramos<small>Sócio-proprietário</small></li></ul></div>
-      <div><h3>Contato</h3><ul><li><a href="tel:+5511956178068">(11) 95617-8068</a></li><li><a href="mailto:altoviassinalizacao@outlook.com">altoviassinalizacao@outlook.com</a></li></ul></div>
-      <div><h3>Endereço</h3><ul><li>Rua Dois, 139, Jardim Bela Vista</li><li>Serra/ES, CEP 29177-495</li><li>Atendemos todo o Brasil</li></ul></div>
+    <div class="foot-grid">
+      <div>
+        <img src="img/obra-santos-dumont-800.webp" width="800" height="1067" loading="lazy" alt="Rodovia sinalizada pela Alto Vias">
+        <p class="tag">Experiência que abre caminhos.</p>
+      </div>
+      <div>
+        <h3>Navegação</h3>
+        <ul><li><a href="#diferenciais">Sobre</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#obras">Obras</a></li><li><a href="#clientes">Clientes</a></li><li><a href="#frota">Frota</a></li><li><a href="#recentes">Recentes</a></li></ul>
+      </div>
+      <div>
+        <h3>Sócios</h3>
+        <ul><li>Alailton Filgueiras<small>Sócio-proprietário</small></li><li>Giovana Filgueiras<small>Sócia-proprietária</small></li><li>Waldemar Ramos<small>Sócio-proprietário</small></li></ul>
+      </div>
+      <div>
+        <h3>Contato</h3>
+        <ul><li><a href="mailto:altoviassinalizacao@outlook.com">altoviassinalizacao@outlook.com</a></li><li><a href="tel:+5511956178068">(11) 95617-8068</a></li><li>Rua Dois, 139, Jardim Bela Vista, Serra/ES, CEP&nbsp;29177-495</li><li>Atendemos todo o Brasil</li></ul>
+      </div>
     </div>
-    <div class="foot-bottom"><span>© 2026 Alto Vias Sinalização Viária</span><span>Desde 2012</span></div>
+    <p class="foot-giant" aria-hidden="true">Alto Vias</p>
+    <div class="foot-bottom"><span>© 2026 Alto Vias Sinalização Viária. Desde 2012.</span><a href="#inicio">Voltar ao topo</a></div>
   </div>
 </footer>
 
